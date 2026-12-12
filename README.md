@@ -33,6 +33,10 @@ PROGRAM:
 
 OUTPUT:
 
+<img width="1920" height="1080" alt="Screenshot (61)" src="https://github.com/user-attachments/assets/bdcc7bd3-9e52-4a7a-b2a9-344c203e629c" />
+
+
+
 RESULT
 
 Thus, the program for creating a Course Registration Database  using ORM has been executed successfully.
